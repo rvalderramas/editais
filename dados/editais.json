@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T04:18:03.630Z",
+  "atualizadoEm": "2026-12-16T19:25:46.649Z",
   "editais": [
     {
       "id": "capes-0645ed6c3b",
@@ -1471,14 +1471,14 @@
       ],
       "primeiraVezVisto": "2026-12-16",
       "ultimaVerificacao": "2026-12-16",
-      "detalheVerificadoEm": "2026-12-16",
-      "pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_2945324_edital_29_2026.pdf/@@display-file/file",
       "inscricoesFim": "2027-02-17",
       "evidencia": {
         "origem": "pagina",
         "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
         "trecho": "inscrição antes de solicitar o cadastramento). Até o dia 17 de fevereiro de 2027"
-      }
+      },
+      "pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_2945324_edital_29_2026.pdf/@@display-file/file",
+      "detalheVerificadoEm": "2026-12-16"
     },
     {
       "id": "fapesp-b02df15412",
@@ -1664,14 +1664,14 @@
       ],
       "primeiraVezVisto": "2026-12-16",
       "ultimaVerificacao": "2026-12-16",
-      "detalheVerificadoEm": "2026-12-16",
-      "pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file/file",
       "inscricoesFim": "2027-03-24",
       "evidencia": {
         "origem": "pagina",
         "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-de-mobilidade-brasillinois",
         "trecho": "Inscrições da CAPES. Até o dia 24 de março de 2027"
-      }
+      },
+      "pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file/file",
+      "detalheVerificadoEm": "2026-12-16"
     },
     {
       "id": "fapesp-fb339c5ad1",
