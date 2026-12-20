@@ -1,64 +1,76 @@
 {
-  "ultimaExecucao": "2026-12-19T14:57:48.143Z",
+  "ultimaExecucao": "2026-12-20T15:14:33.683Z",
   "fontes": [
     {
       "fonte": "cnpq",
-      "inicio": "2026-12-19T14:57:18.430Z",
-      "fim": "2026-12-19T14:57:19.673Z",
-      "ok": true,
+      "inicio": "2026-12-20T15:13:17.799Z",
+      "fim": "2026-12-20T15:13:17.799Z",
+      "ok": false,
       "encontrados": 12,
-      "comPrazo": 12
+      "comPrazo": 0,
+      "erro": "fetch failed"
     },
     {
       "fonte": "capes",
-      "inicio": "2026-12-19T14:57:19.673Z",
-      "fim": "2026-12-19T14:57:23.443Z",
-      "ok": true,
+      "inicio": "2026-12-20T15:13:30.571Z",
+      "fim": "2026-12-20T15:13:30.572Z",
+      "ok": false,
       "encontrados": 37,
-      "comPrazo": 32
+      "comPrazo": 0,
+      "erro": "fetch failed"
     },
     {
       "fonte": "finep",
-      "inicio": "2026-12-19T14:57:23.443Z",
-      "fim": "2026-12-19T14:57:35.252Z",
+      "inicio": "2026-12-20T15:13:30.572Z",
+      "fim": "2026-12-20T15:13:44.814Z",
       "ok": true,
       "encontrados": 14,
       "comPrazo": 12
     },
     {
       "fonte": "embrapii",
-      "inicio": "2026-12-19T14:57:35.253Z",
-      "fim": "2026-12-19T14:57:37.154Z",
+      "inicio": "2026-12-20T15:13:44.814Z",
+      "fim": "2026-12-20T15:13:45.964Z",
       "ok": true,
       "encontrados": 15,
       "comPrazo": 7
     },
     {
       "fonte": "bndes",
-      "inicio": "2026-12-19T14:57:37.154Z",
-      "fim": "2026-12-19T14:57:39.203Z",
-      "ok": true,
+      "inicio": "2026-12-20T15:14:24.677Z",
+      "fim": "2026-12-20T15:14:24.677Z",
+      "ok": false,
       "encontrados": 3,
-      "comPrazo": 0
+      "comPrazo": 0,
+      "erro": "fetch failed"
     },
     {
       "fonte": "fapesp",
-      "inicio": "2026-12-19T14:57:39.203Z",
-      "fim": "2026-12-19T14:57:40.626Z",
+      "inicio": "2026-12-20T15:14:24.677Z",
+      "fim": "2026-12-20T15:14:26.027Z",
       "ok": true,
       "encontrados": 19,
       "comPrazo": 13
     },
     {
       "fonte": "fapesc",
-      "inicio": "2026-12-19T14:57:40.626Z",
-      "fim": "2026-12-19T14:57:47.948Z",
+      "inicio": "2026-12-20T15:14:26.027Z",
+      "fim": "2026-12-20T15:14:33.664Z",
       "ok": true,
       "encontrados": 3,
       "comPrazo": 2
     }
   ],
   "historico": [
+    {
+      "data": "2026-12-20T15:14:33.683Z",
+      "total": 103,
+      "falhas": [
+        "cnpq",
+        "capes",
+        "bndes"
+      ]
+    },
     {
       "data": "2026-12-19T14:57:48.143Z",
       "total": 103,
