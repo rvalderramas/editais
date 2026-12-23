@@ -1,64 +1,74 @@
 {
-  "ultimaExecucao": "2026-12-22T16:40:49.210Z",
+  "ultimaExecucao": "2026-12-23T16:31:51.881Z",
   "fontes": [
     {
       "fonte": "cnpq",
-      "inicio": "2026-12-22T16:39:35.840Z",
-      "fim": "2026-12-22T16:39:36.811Z",
-      "ok": true,
+      "inicio": "2026-12-23T16:31:11.325Z",
+      "fim": "2026-12-23T16:31:11.325Z",
+      "ok": false,
       "encontrados": 12,
-      "comPrazo": 12
+      "comPrazo": 0,
+      "erro": "fetch failed"
     },
     {
       "fonte": "capes",
-      "inicio": "2026-12-22T16:39:36.811Z",
-      "fim": "2026-12-22T16:40:26.586Z",
-      "ok": true,
+      "inicio": "2026-12-23T16:31:24.099Z",
+      "fim": "2026-12-23T16:31:24.099Z",
+      "ok": false,
       "encontrados": 39,
-      "comPrazo": 34
+      "comPrazo": 0,
+      "erro": "fetch failed"
     },
     {
       "fonte": "finep",
-      "inicio": "2026-12-22T16:40:26.586Z",
-      "fim": "2026-12-22T16:40:37.938Z",
+      "inicio": "2026-12-23T16:31:24.099Z",
+      "fim": "2026-12-23T16:31:38.872Z",
       "ok": true,
       "encontrados": 14,
       "comPrazo": 12
     },
     {
       "fonte": "embrapii",
-      "inicio": "2026-12-22T16:40:37.939Z",
-      "fim": "2026-12-22T16:40:39.432Z",
+      "inicio": "2026-12-23T16:31:38.872Z",
+      "fim": "2026-12-23T16:31:40.152Z",
       "ok": true,
       "encontrados": 15,
       "comPrazo": 7
     },
     {
       "fonte": "bndes",
-      "inicio": "2026-12-22T16:40:39.432Z",
-      "fim": "2026-12-22T16:40:41.012Z",
+      "inicio": "2026-12-23T16:31:40.153Z",
+      "fim": "2026-12-23T16:31:42.956Z",
       "ok": true,
       "encontrados": 3,
       "comPrazo": 0
     },
     {
       "fonte": "fapesp",
-      "inicio": "2026-12-22T16:40:41.012Z",
-      "fim": "2026-12-22T16:40:42.775Z",
+      "inicio": "2026-12-23T16:31:42.956Z",
+      "fim": "2026-12-23T16:31:44.493Z",
       "ok": true,
       "encontrados": 19,
       "comPrazo": 13
     },
     {
       "fonte": "fapesc",
-      "inicio": "2026-12-22T16:40:42.775Z",
-      "fim": "2026-12-22T16:40:49.184Z",
+      "inicio": "2026-12-23T16:31:44.493Z",
+      "fim": "2026-12-23T16:31:51.864Z",
       "ok": true,
       "encontrados": 3,
       "comPrazo": 2
     }
   ],
   "historico": [
+    {
+      "data": "2026-12-23T16:31:51.881Z",
+      "total": 105,
+      "falhas": [
+        "cnpq",
+        "capes"
+      ]
+    },
     {
       "data": "2026-12-22T16:40:49.210Z",
       "total": 105,
