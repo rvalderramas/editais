@@ -1,66 +1,74 @@
 {
-  "ultimaExecucao": "2026-12-23T16:31:51.881Z",
+  "ultimaExecucao": "2026-12-24T16:25:49.903Z",
   "fontes": [
     {
       "fonte": "cnpq",
-      "inicio": "2026-12-23T16:31:11.325Z",
-      "fim": "2026-12-23T16:31:11.325Z",
-      "ok": false,
+      "inicio": "2026-12-24T16:23:55.729Z",
+      "fim": "2026-12-24T16:23:56.995Z",
+      "ok": true,
       "encontrados": 12,
-      "comPrazo": 0,
-      "erro": "fetch failed"
+      "comPrazo": 12
     },
     {
       "fonte": "capes",
-      "inicio": "2026-12-23T16:31:24.099Z",
-      "fim": "2026-12-23T16:31:24.099Z",
-      "ok": false,
+      "inicio": "2026-12-24T16:23:56.995Z",
+      "fim": "2026-12-24T16:23:58.455Z",
+      "ok": true,
       "encontrados": 39,
-      "comPrazo": 0,
-      "erro": "fetch failed"
+      "comPrazo": 34
     },
     {
       "fonte": "finep",
-      "inicio": "2026-12-23T16:31:24.099Z",
-      "fim": "2026-12-23T16:31:38.872Z",
+      "inicio": "2026-12-24T16:23:58.455Z",
+      "fim": "2026-12-24T16:24:11.509Z",
       "ok": true,
       "encontrados": 14,
       "comPrazo": 12
     },
     {
       "fonte": "embrapii",
-      "inicio": "2026-12-23T16:31:38.872Z",
-      "fim": "2026-12-23T16:31:40.152Z",
+      "inicio": "2026-12-24T16:24:11.509Z",
+      "fim": "2026-12-24T16:24:22.477Z",
       "ok": true,
       "encontrados": 15,
       "comPrazo": 7
     },
     {
       "fonte": "bndes",
-      "inicio": "2026-12-23T16:31:40.153Z",
-      "fim": "2026-12-23T16:31:42.956Z",
-      "ok": true,
+      "inicio": "2026-12-24T16:24:59.687Z",
+      "fim": "2026-12-24T16:24:59.687Z",
+      "ok": false,
       "encontrados": 3,
-      "comPrazo": 0
+      "comPrazo": 0,
+      "erro": "fetch failed"
     },
     {
       "fonte": "fapesp",
-      "inicio": "2026-12-23T16:31:42.956Z",
-      "fim": "2026-12-23T16:31:44.493Z",
-      "ok": true,
+      "inicio": "2026-12-24T16:25:43.294Z",
+      "fim": "2026-12-24T16:25:43.294Z",
+      "ok": false,
       "encontrados": 19,
-      "comPrazo": 13
+      "comPrazo": 0,
+      "erro": "Marca de início não encontrada: \"Abertas (Todas) </b>\". A página pode ter mudado."
     },
     {
       "fonte": "fapesc",
-      "inicio": "2026-12-23T16:31:44.493Z",
-      "fim": "2026-12-23T16:31:51.864Z",
+      "inicio": "2026-12-24T16:25:43.294Z",
+      "fim": "2026-12-24T16:25:49.878Z",
       "ok": true,
       "encontrados": 3,
       "comPrazo": 2
     }
   ],
   "historico": [
+    {
+      "data": "2026-12-24T16:25:49.903Z",
+      "total": 105,
+      "falhas": [
+        "bndes",
+        "fapesp"
+      ]
+    },
     {
       "data": "2026-12-23T16:31:51.881Z",
       "total": 105,
