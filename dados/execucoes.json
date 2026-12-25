@@ -1,42 +1,42 @@
 {
-  "ultimaExecucao": "2026-12-24T16:25:49.903Z",
+  "ultimaExecucao": "2026-12-25T16:31:33.472Z",
   "fontes": [
     {
       "fonte": "cnpq",
-      "inicio": "2026-12-24T16:23:55.729Z",
-      "fim": "2026-12-24T16:23:56.995Z",
+      "inicio": "2026-12-25T16:29:52.151Z",
+      "fim": "2026-12-25T16:29:53.099Z",
       "ok": true,
       "encontrados": 12,
       "comPrazo": 12
     },
     {
       "fonte": "capes",
-      "inicio": "2026-12-24T16:23:56.995Z",
-      "fim": "2026-12-24T16:23:58.455Z",
+      "inicio": "2026-12-25T16:29:53.099Z",
+      "fim": "2026-12-25T16:30:30.965Z",
       "ok": true,
       "encontrados": 39,
       "comPrazo": 34
     },
     {
       "fonte": "finep",
-      "inicio": "2026-12-24T16:23:58.455Z",
-      "fim": "2026-12-24T16:24:11.509Z",
+      "inicio": "2026-12-25T16:30:30.965Z",
+      "fim": "2026-12-25T16:30:44.995Z",
       "ok": true,
       "encontrados": 14,
       "comPrazo": 12
     },
     {
       "fonte": "embrapii",
-      "inicio": "2026-12-24T16:24:11.509Z",
-      "fim": "2026-12-24T16:24:22.477Z",
+      "inicio": "2026-12-25T16:30:44.995Z",
+      "fim": "2026-12-25T16:30:46.912Z",
       "ok": true,
       "encontrados": 15,
       "comPrazo": 7
     },
     {
       "fonte": "bndes",
-      "inicio": "2026-12-24T16:24:59.687Z",
-      "fim": "2026-12-24T16:24:59.687Z",
+      "inicio": "2026-12-25T16:31:24.851Z",
+      "fim": "2026-12-25T16:31:24.851Z",
       "ok": false,
       "encontrados": 3,
       "comPrazo": 0,
@@ -44,23 +44,29 @@
     },
     {
       "fonte": "fapesp",
-      "inicio": "2026-12-24T16:25:43.294Z",
-      "fim": "2026-12-24T16:25:43.294Z",
-      "ok": false,
+      "inicio": "2026-12-25T16:31:24.851Z",
+      "fim": "2026-12-25T16:31:26.094Z",
+      "ok": true,
       "encontrados": 19,
-      "comPrazo": 0,
-      "erro": "Marca de início não encontrada: \"Abertas (Todas) </b>\". A página pode ter mudado."
+      "comPrazo": 13
     },
     {
       "fonte": "fapesc",
-      "inicio": "2026-12-24T16:25:43.294Z",
-      "fim": "2026-12-24T16:25:49.878Z",
+      "inicio": "2026-12-25T16:31:26.094Z",
+      "fim": "2026-12-25T16:31:33.456Z",
       "ok": true,
       "encontrados": 3,
       "comPrazo": 2
     }
   ],
   "historico": [
+    {
+      "data": "2026-12-25T16:31:33.472Z",
+      "total": 105,
+      "falhas": [
+        "bndes"
+      ]
+    },
     {
       "data": "2026-12-24T16:25:49.903Z",
       "total": 105,
